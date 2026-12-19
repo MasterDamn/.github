@@ -1,6 +1,6 @@
 [![Master Damn](https://raw.githubusercontent.com/MasterDamn/.github/main/media/master-damn.jpg)](https://masterdamn.github.io/)
 
-## [硅基造物局](https://masterdamn.github.io/)
+## [该死的发明](https://masterdamn.github.io/)
 
 ### 圣诞特辑 · 星愿镇
 
